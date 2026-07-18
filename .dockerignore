@@ -1,0 +1,11 @@
+.venv/
+venv/
+.git/
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/
+*.egg-info/
+.coverage
+*.db

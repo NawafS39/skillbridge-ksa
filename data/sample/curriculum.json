@@ -1,0 +1,105 @@
+{
+  "program": {
+    "name_en": "B.Sc. Information Technology",
+    "name_ar": "بكالوريوس تقنية المعلومات",
+    "institution": "Sample Saudi University"
+  },
+  "courses": [
+    {
+      "code": "IT101",
+      "name_en": "Intro to Programming",
+      "name_ar": "مقدمة في البرمجة",
+      "description_en": "Foundations of programming using Python, covering algorithms and problem solving.",
+      "description_ar": "أساسيات البرمجة باستخدام بايثون، وتغطي الخوارزميات وحل المشكلات.",
+      "level": 1
+    },
+    {
+      "code": "IT102",
+      "name_en": "Databases",
+      "name_ar": "قواعد البيانات",
+      "description_en": "Relational database design and SQL for querying and managing data.",
+      "description_ar": "تصميم قواعد البيانات العلائقية واستخدام SQL لإدارة البيانات والاستعلام عنها.",
+      "level": 1
+    },
+    {
+      "code": "IT201",
+      "name_en": "Web Development",
+      "name_ar": "تطوير الويب",
+      "description_en": "Building web applications with HTML, JavaScript, and RESTful APIs.",
+      "description_ar": "بناء تطبيقات الويب باستخدام HTML وجافا سكريبت وواجهات برمجة التطبيقات.",
+      "level": 2
+    },
+    {
+      "code": "IT202",
+      "name_en": "Computer Networks",
+      "name_ar": "شبكات الحاسب",
+      "description_en": "Networking fundamentals, Cisco devices, and the TCP/IP protocol suite.",
+      "description_ar": "أساسيات الشبكات وأجهزة سيسكو وحزمة بروتوكولات TCP/IP.",
+      "level": 2
+    },
+    {
+      "code": "IT203",
+      "name_en": "Operating Systems",
+      "name_ar": "أنظمة التشغيل",
+      "description_en": "Operating system concepts covering Linux and Windows Server administration.",
+      "description_ar": "مفاهيم أنظمة التشغيل وإدارة لينكس وويندوز سيرفر.",
+      "level": 2
+    },
+    {
+      "code": "IT301",
+      "name_en": "Data Analysis",
+      "name_ar": "تحليل البيانات",
+      "description_en": "Data analysis with Excel and statistics, including data visualization with Power BI.",
+      "description_ar": "تحليل البيانات باستخدام إكسل والإحصاء، وتصور البيانات باستخدام باور بي آي.",
+      "level": 3
+    },
+    {
+      "code": "IT302",
+      "name_en": "Information Security Fundamentals",
+      "name_ar": "أساسيات أمن المعلومات",
+      "description_en": "Core concepts of information security and network security best practices.",
+      "description_ar": "المفاهيم الأساسية لأمن المعلومات وأفضل ممارسات أمن الشبكات.",
+      "level": 3
+    },
+    {
+      "code": "IT303",
+      "name_en": "Software Engineering",
+      "name_ar": "هندسة البرمجيات",
+      "description_en": "Software engineering practices including Git, testing, and project management.",
+      "description_ar": "ممارسات هندسة البرمجيات بما في ذلك جيت والاختبار وإدارة المشاريع.",
+      "level": 3
+    },
+    {
+      "code": "IT304",
+      "name_en": "Cloud Fundamentals",
+      "name_ar": "أساسيات الحوسبة السحابية",
+      "description_en": "Introduction to cloud computing concepts and services on AWS.",
+      "description_ar": "مقدمة في مفاهيم الحوسبة السحابية وخدمات أمازون ويب سيرفسز.",
+      "level": 3
+    },
+    {
+      "code": "IT401",
+      "name_en": "Machine Learning Intro",
+      "name_ar": "مقدمة في تعلم الآلة",
+      "description_en": "Introduction to machine learning using Python and statistics.",
+      "description_ar": "مقدمة في تعلم الآلة باستخدام بايثون والإحصاء.",
+      "level": 4
+    },
+    {
+      "code": "IT402",
+      "name_en": "Mobile Development",
+      "name_ar": "تطوير تطبيقات الجوال",
+      "description_en": "Principles and practice of mobile development for modern platforms.",
+      "description_ar": "مبادئ وممارسات تطوير تطبيقات الجوال للمنصات الحديثة.",
+      "level": 4
+    },
+    {
+      "code": "IT403",
+      "name_en": "Capstone Project",
+      "name_ar": "مشروع التخرج",
+      "description_en": "Capstone project applying project management, APIs, and Git in a real system.",
+      "description_ar": "مشروع تخرج يطبق إدارة المشاريع وواجهات برمجة التطبيقات وجيت في نظام حقيقي.",
+      "level": 4
+    }
+  ]
+}

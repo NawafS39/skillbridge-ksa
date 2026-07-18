@@ -1,0 +1,59 @@
+alias,lang,skill_id,note
+بايثون,ar,python,
+لغة بايثون,ar,python,
+جافا,ar,java,
+جافا سكريبت,ar,javascript,
+اس كيو ال,ar,sql,
+سيكوال,ar,sql,
+قواعد البيانات,ar,sql,
+قواعد بيانات,ar,sql,
+تحليل البيانات,ar,data-analysis,
+محلل بيانات,ar,data-analysis,
+علم البيانات,ar,data-science,
+هندسة البيانات,ar,data-engineering,
+مستودع البيانات,ar,data-warehouse,
+تصور البيانات,ar,data-visualization,
+التصور البياني,ar,data-visualization,
+الإحصاء,ar,statistics,
+تعلم الآلة,ar,machine-learning,
+التعلم الآلي,ar,machine-learning,
+التعلم العميق,ar,deep-learning,
+الذكاء الاصطناعي,ar,artificial-intelligence,
+اكسل,ar,excel,
+إكسل,ar,excel,
+باور بي اي,ar,power-bi,
+تابلو,ar,tableau,
+الأمن السيبراني,ar,cybersecurity,
+امن سيبراني,ar,cybersecurity,
+أمن المعلومات,ar,information-security,
+امن الشبكات,ar,network-security,
+اختبار الاختراق,ar,penetration-testing,
+الاستجابة للحوادث,ar,incident-response,
+سبلانك,ar,splunk,
+الحوسبة السحابية,ar,cloud-computing,
+حوسبة سحابية,ar,cloud-computing,
+أمازون ويب سيرفسز,ar,aws,
+ازور,ar,azure,
+أزور,ar,azure,
+دوكر,ar,docker,
+كوبرنيتيس,ar,kubernetes,
+ديف أوبس,ar,devops,
+لينكس,ar,linux,
+ويندوز سيرفر,ar,windows-server,
+الشبكات,ar,networking,
+سيسكو,ar,cisco,
+جدار الحماية,ar,firewalls,
+دعم فني,ar,technical-support,
+مكتب المساعدة,ar,help-desk,
+اكتيف دايركتوري,ar,active-directory,
+ساب,ar,sap,
+ml,en,machine-learning,shorthand
+ai,en,artificial-intelligence,shorthand
+k8s,en,kubernetes,shorthand
+js,en,javascript,shorthand
+powerbi,en,power-bi,shorthand
+power bi,en,power-bi,shorthand
+ci/cd,en,ci-cd,shorthand
+pen testing,en,penetration-testing,shorthand
+sec ops,en,incident-response,shorthand
+sql server,en,sql,shorthand

@@ -1,0 +1,7 @@
+theme: jekyll-theme-cayman
+title: SkillBridge KSA
+description: Bilingual Arabic–English skill-gap analytics for the Saudi IT job market
+exclude:
+  - evaluation-report.md
+  - open-source-evaluation.md
+  - cv-entry.md

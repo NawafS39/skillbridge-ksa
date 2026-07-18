@@ -1,0 +1,61 @@
+skill_id,esco_label,esco_group,label_ar
+python,Python,programming languages,بايثون
+java,Java,programming languages,جافا
+javascript,JavaScript,programming languages,جافا سكريبت
+typescript,TypeScript,programming languages,تايبسكريبت
+sql,SQL,databases,إس كيو إل
+nosql,NoSQL,databases,قواعد بيانات لا علائقية
+html-css,HTML/CSS,programming languages,إتش تي إم إل/سي إس إس
+react,React,programming languages,رياكت
+nodejs,Node.js,programming languages,نود جي إس
+git,Git,software engineering practices,جيت
+apis,APIs,software engineering practices,واجهات برمجة التطبيقات
+test-automation,Test Automation,software engineering practices,أتمتة الاختبار
+agile,Agile Methodologies,software engineering practices,المنهجية الرشيقة
+project-management,Project Management,business and management,إدارة المشاريع
+business-analysis,Business Analysis,business and management,تحليل الأعمال
+data-analysis,Data Analysis,data science and analytics,تحليل البيانات
+data-science,Data Science,data science and analytics,علم البيانات
+data-engineering,Data Engineering,data science and analytics,هندسة البيانات
+data-visualization,Data Visualization,data science and analytics,تصور البيانات
+statistics,Statistics,data science and analytics,الإحصاء
+machine-learning,Machine Learning,data science and analytics,تعلم الآلة
+deep-learning,Deep Learning,data science and analytics,التعلم العميق
+artificial-intelligence,Artificial Intelligence,data science and analytics,الذكاء الاصطناعي
+excel,Microsoft Excel,data science and analytics,إكسل
+power-bi,Power BI,data science and analytics,باور بي آي
+tableau,Tableau,data science and analytics,تابلو
+data-warehouse,Data Warehousing,databases,مستودع البيانات
+etl,ETL,data science and analytics,استخراج وتحويل وتحميل البيانات
+cybersecurity,Cybersecurity,security,الأمن السيبراني
+information-security,Information Security,security,أمن المعلومات
+network-security,Network Security,security,أمن الشبكات
+penetration-testing,Penetration Testing,security,اختبار الاختراق
+incident-response,Incident Response,security,الاستجابة للحوادث
+splunk,Splunk,security,سبلانك
+endpoint-security,Endpoint Security,security,أمن نقاط النهاية
+siem,SIEM,security,إدارة معلومات وأحداث الأمن
+cloud-computing,Cloud Computing,cloud and infrastructure,الحوسبة السحابية
+aws,Amazon Web Services (AWS),cloud and infrastructure,أمازون ويب سيرفسز
+azure,Microsoft Azure,cloud and infrastructure,مايكروسوفت أزور
+gcp,Google Cloud Platform (GCP),cloud and infrastructure,منصة جوجل السحابية
+docker,Docker,cloud and infrastructure,دوكر
+kubernetes,Kubernetes,cloud and infrastructure,كوبرنيتيس
+devops,DevOps,cloud and infrastructure,ديف أوبس
+ci-cd,CI/CD,cloud and infrastructure,التكامل والتسليم المستمر
+terraform,Terraform,cloud and infrastructure,تيرافورم
+linux,Linux,support and operations,لينكس
+windows-server,Windows Server,support and operations,ويندوز سيرفر
+networking,Computer Networking,networking,الشبكات
+cisco,Cisco Systems,networking,سيسكو
+tcp-ip,TCP/IP,networking,بروتوكول تي سي بي/آي بي
+firewalls,Firewalls,networking,جدار الحماية
+vpn,VPN,networking,الشبكة الافتراضية الخاصة
+technical-support,Technical Support,support and operations,الدعم الفني
+help-desk,Help Desk,support and operations,مكتب المساعدة
+itil,ITIL,support and operations,آيتيل
+active-directory,Active Directory,support and operations,اكتيف دايركتوري
+sap,SAP,business and management,ساب
+mobile-development,Mobile Development,programming languages,تطوير تطبيقات الجوال
+web-development,Web Development,programming languages,تطوير الويب
+oracle-db,Oracle Database,databases,قاعدة بيانات أوراكل

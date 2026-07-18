@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Verify sample data is reproducible
+        run: |
+          python scripts/generate_sample_data.py
+          git diff --exit-code -- data/sample
+      - name: Run pipeline on sample data
+        run: python scripts/run_pipeline.py
+      - name: Run evaluation
+        run: python scripts/run_evaluation.py
+      - name: Tests
+        run: pytest -q

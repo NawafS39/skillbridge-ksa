@@ -1,0 +1,61 @@
+text,language,true_skills,true_category
+"We are hiring a Data Analyst in Riyadh who is proficient in SQL, Excel, and Power BI to build dashboards for our commercial team.",en,sql;excel;power-bi,Data and Analytics
+تعلن شركة سعودية رائدة عن حاجتها إلى محلل بيانات يجيد استخدام تحليل البيانات و تصور البيانات و إكسل لدعم فريق العمليات.,ar,data-analysis;data-visualization;excel,Data and Analytics
+"Join our analytics team as a Data Scientist; strong background in Machine Learning, Statistics, and Python is required.",en,data-science;machine-learning;statistics;python,Data and Analytics
+مطلوب مهندس بيانات لديه خبرة في هندسة البيانات و مستودع البيانات و استخراج وتحويل وتحميل البيانات لبناء أنابيب معالجة موثوقة.,ar,data-engineering;data-warehouse;etl,Data and Analytics
+نبحث عن Data Analyst يجيد Tableau و SQL لإعداد التقارير الشهرية.,mixed,tableau;sql,Data and Analytics
+The role requires hands-on experience with Deep Learning and Artificial Intelligence to develop predictive models for customer churn.,en,deep-learning;artificial-intelligence,Data and Analytics
+الوظيفة تتطلب إتقان تعلم الآلة و الذكاء الاصطناعي لتطوير نماذج تنبؤية للمبيعات.,ar,machine-learning;artificial-intelligence,Data and Analytics
+نبحث عن BI Developer يجيد Power BI و تصور البيانات لإعادة تصميم لوحات المعلومات.,mixed,power-bi;data-visualization,Data and Analytics
+مطلوب Data Analyst للعمل بدوام كامل في جدة، خبرة في statistics و data analysis ضرورية.,mixed,statistics;data-analysis,Data and Analytics
+شركة ناشئة في الرياض تبحث عن محلل بيانات يمتلك مهارات قوية في إكسل و باور بي آي لدعم قرارات الإدارة.,ar,data-analysis;excel;power-bi,Data and Analytics
+We are looking for a Backend Developer with strong Python and Git skills to maintain our internal APIs.,en,python;git;apis,Software Development
+مطلوب مطور برمجيات يجيد جافا و جيت للعمل على تطبيقات المؤسسة.,ar,java;git,Software Development
+We need a Frontend Developer with strong JavaScript and React skills to build our new customer portal.,en,javascript;react,Software Development
+فريقنا يبحث عن مطور ويب يجيد تطوير الويب و جافا سكريبت لبناء واجهات تفاعلية.,ar,web-development;javascript,Software Development
+"The ideal candidate has experience with Node.js, TypeScript, and Test Automation for our e-commerce platform.",en,nodejs;typescript;test-automation,Software Development
+نبحث عن Full Stack Developer يجيد React و Node.js للعمل على منصتنا الإلكترونية.,mixed,react;nodejs,Software Development
+الشركة تبحث عن مطور تطبيقات جوال لديه خبرة في تطوير تطبيقات الجوال و المنهجية الرشيقة.,ar,mobile-development;agile,Software Development
+Our team is hiring a Web Developer responsible for building and maintaining RESTful APIs using modern Web Development practices.,en,apis;web-development,Software Development
+مطلوب مهندس جودة برمجيات يجيد أتمتة الاختبار و جيت لضمان جودة الإصدارات.,ar,test-automation;git,Software Development
+الشركة تستخدم TypeScript و تتبنى منهجية Agile في عمليات التطوير.,mixed,typescript;agile,Software Development
+"We are hiring a Security Analyst with expertise in Cybersecurity, Incident Response, and SIEM tools to protect our infrastructure.",en,cybersecurity;incident-response;siem,Cybersecurity
+مطلوب مختص أمن سيبراني يجيد اختبار الاختراق و الاستجابة للحوادث لحماية أنظمة الشركة.,ar,cybersecurity;penetration-testing;incident-response,Cybersecurity
+The role focuses on Network Security and Endpoint Security to reduce the attack surface across all company devices.,en,network-security;endpoint-security,Cybersecurity
+نبحث عن محلل SOC يجيد استخدام Splunk و SIEM لمراقبة الأحداث الأمنية.,mixed,splunk;siem,Cybersecurity
+تعلن الشركة عن حاجتها لمهندس أمن سيبراني يمتلك معرفة عميقة في أمن الشبكات و اختبار الاختراق.,ar,cybersecurity;network-security;penetration-testing,Cybersecurity
+Candidates must demonstrate hands-on knowledge of Information Security and Incident Response procedures during on-call rotations.,en,information-security;incident-response,Cybersecurity
+الوظيفة تشمل إدارة جدار الحماية و أمن نقاط النهاية لحماية شبكة الشركة من الاختراقات.,ar,firewalls;endpoint-security,Cybersecurity
+"We are seeking a SOC Engineer experienced in SIEM, Splunk, and Cybersecurity best practices for 24/7 threat monitoring.",en,siem;splunk;cybersecurity,Cybersecurity
+We are hiring a Cloud Engineer with strong AWS and Docker skills to manage our containerized workloads.,en,aws;docker,Cloud and DevOps
+مطلوب مهندس سحابي يجيد الحوسبة السحابية و دوكر لإدارة بنية الشركة التقنية.,ar,cloud-computing;docker,Cloud and DevOps
+"The DevOps Engineer role requires Kubernetes, CI/CD, and Terraform experience to automate our deployment pipelines.",en,devops;kubernetes;ci-cd;terraform,Cloud and DevOps
+نبحث عن مهندس DevOps يجيد Azure و Kubernetes لإدارة الأنظمة السحابية.,mixed,devops;azure;kubernetes,Cloud and DevOps
+الشركة تبحث عن مهندس بنية سحابية يمتلك خبرة في أمازون ويب سيرفسز و كوبرنيتيس.,ar,aws;kubernetes,Cloud and DevOps
+Looking for a Site Reliability Engineer skilled in GCP and DevOps practices to improve platform reliability.,en,gcp;devops,Cloud and DevOps
+مطلوب مختص DevOps يجيد التكامل والتسليم المستمر و تيرافورم لأتمتة عمليات النشر.,ar,devops;ci-cd;terraform,Cloud and DevOps
+نحتاج إلى مهندس بنية تحتية يمتلك خبرة في الحوسبة السحابية و أزور لترحيل الأنظمة القديمة.,ar,cloud-computing;azure,Cloud and DevOps
+We are hiring a Network Engineer with strong Cisco and TCP/IP knowledge to maintain our branch connectivity.,en,cisco;tcp-ip,Networking
+مطلوب مهندس شبكات يجيد إدارة سيسكو و جدار الحماية لحماية شبكة المؤسسة.,ar,cisco;firewalls,Networking
+The role involves configuring Firewalls and VPN connections to secure remote employee access.,en,firewalls;vpn,Networking
+نبحث عن مهندس شبكات يجيد Cisco و TCP/IP لإدارة البنية التحتية.,mixed,cisco;tcp-ip,Networking
+الشركة تبحث عن فني شبكات يمتلك معرفة عميقة في الشبكات و الشبكة الافتراضية الخاصة.,ar,networking;vpn,Networking
+We need a Network Administrator experienced with Computer Networking and Cisco Systems to support our data centers.,en,networking;cisco,Networking
+We are hiring an IT Support Technician with hands-on Linux and Windows Server administration skills.,en,linux;windows-server,IT Support
+مطلوب فني دعم فني يمتلك خبرة في مكتب المساعدة و اكتيف دايركتوري لدعم موظفي الشركة.,ar,technical-support;help-desk;active-directory,IT Support
+The IT Help Desk role requires strong Technical Support and ITIL process knowledge for ticket resolution.,en,help-desk;technical-support;itil,IT Support
+نبحث عن Support Engineer يجيد Linux و Active Directory لدعم الأنظمة الداخلية.,mixed,linux;active-directory,IT Support
+الشركة تبحث عن مهندس دعم تقني يمتلك خبرة في لينكس و ويندوز سيرفر لصيانة الخوادم.,ar,technical-support;linux;windows-server,IT Support
+We need a Systems Administrator familiar with Active Directory and ITIL best practices to manage user access.,en,active-directory;itil,IT Support
+مطلوب موظف دعم فني للرد على استفسارات العملاء و حل المشكلات التقنية الأساسية.,ar,technical-support,IT Support
+The Help Desk Analyst position involves Windows Server troubleshooting and basic ITIL-aligned incident logging.,en,help-desk;windows-server;itil,IT Support
+We are looking for a Project Manager with strong Project Management and Business Analysis skills to lead cross-functional teams.,en,project-management;business-analysis,Other
+مطلوب مدير مشاريع يجيد إدارة المشاريع و تحليل الأعمال لقيادة فريق العمل.,ar,project-management;business-analysis,Other
+The Finance department is hiring an SAP Consultant to support ERP implementation and reporting.,en,sap,Other
+شركة كبرى تبحث عن مستشار ساب لدعم أنظمة تخطيط موارد المؤسسة.,ar,sap,Other
+We are looking for a friendly and reliable Office Assistant to support daily administrative tasks in our Riyadh office.,en,,Other
+الشركة بحاجة إلى موظف استقبال يتمتع بمهارات تواصل ممتازة و لباقة في التعامل مع العملاء.,ar,,Other
+مطلوب Office Boy للعمل في مكتبنا بمدينة الرياض، دوام كامل مع راتب مجزٍ.,mixed,,Other
+We need a Business Analyst to gather requirements and support Project Management activities across departments.,en,business-analysis;project-management,Other
+تبحث الشركة عن سائق توصيل يمتلك رخصة قيادة سارية و خبرة في التعامل مع العملاء.,ar,,Other
+فريق الموارد البشرية يبحث عن منسق توظيف لإدارة جدولة المقابلات و التواصل مع المرشحين.,ar,,Other
