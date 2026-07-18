@@ -3,8 +3,6 @@ title: "SkillBridge KSA — Case Study"
 description: "Bilingual Arabic–English analytics measuring the gap between university IT curricula and Saudi tech job-market demand."
 ---
 
-# SkillBridge KSA — Case Study
-
 **Bilingual (Arabic–English) analytics that measures the gap between what Saudi universities teach and what the Saudi tech job market demands.**
 
 [**Live Demo**](https://213.199.34.46.sslip.io/skillbridge/) · [**GitHub**](https://github.com/NawafS39/skillbridge-ksa)
